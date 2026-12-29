@@ -1,0 +1,11 @@
+/* Wangcharu typography — Anuphan by Cadson Demak; licensed SIL Open Font License 1.1.
+   Font source: https://github.com/google/fonts/tree/main/ofl/anuphan
+   One type family for Thai pages, with the existing layout and brand colors retained. */
+:root:lang(th){--display:"Anuphan",system-ui,sans-serif;--body:"Anuphan",system-ui,sans-serif;--small:var(--body)}
+body:lang(th){font-family:var(--body)}
+body:lang(th) :is(h1,h2,h3,h4,h5,h6,button,input,select,textarea,summary){font-family:var(--display)}
+body:lang(th) .script{font-family:var(--display)}
+body:lang(th) .wc-head .bar>nav>a{font-family:var(--body)}
+body:lang(th) .wc-copy h1{font-family:var(--display);letter-spacing:0}
+body:lang(th) .wc-chapter h2{font-family:var(--display);letter-spacing:0}
+body:lang(th) .wc-chapter p{font-family:var(--body)}
